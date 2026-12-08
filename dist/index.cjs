@@ -7,12 +7,14 @@ var __getOwnPropNames = Object.getOwnPropertyNames;
 var __getProtoOf = Object.getPrototypeOf;
 var __hasOwnProp = Object.prototype.hasOwnProperty;
 var __copyProps = (to, from, except, desc) => {
-	if (from && typeof from === "object" || typeof from === "function") for (var keys = __getOwnPropNames(from), i = 0, n = keys.length, key; i < n; i++) {
-		key = keys[i];
-		if (!__hasOwnProp.call(to, key) && key !== except) __defProp(to, key, {
-			get: ((k) => from[k]).bind(null, key),
-			enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable
-		});
+	if (from && typeof from === "object" || typeof from === "function") {
+		for (let key of __getOwnPropNames(from)) if (!__hasOwnProp.call(to, key) && key !== except) {
+			desc = __getOwnPropDesc(from, key);
+			__defProp(to, key, {
+				get: desc && desc.get && !desc.configurable ? desc.get : () => from[key],
+				enumerable: !desc || desc.enumerable
+			});
+		}
 	}
 	return to;
 };
@@ -25,8 +27,8 @@ let _wordpress_i18n = require("@wordpress/i18n");
 let react_jsx_runtime = require("react/jsx-runtime");
 let react = require("react");
 let clsx = require("clsx");
-clsx = __toESM(clsx);
 let _wordpress_components = require("@wordpress/components");
+clsx = __toESM(clsx);
 // src/helpers.tsx
 const baseDomain = (url) => {
 	const withoutProtocol = url.replace(/^[^/]+:\/\//, "");
