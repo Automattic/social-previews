@@ -5,9 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [3.4.9-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
+## [3.4.9] - 2026-12-18
+### Changed
+- Internal updates.
 
 ## [3.4.8] - 2026-12-16
 ### Changed
@@ -329,7 +329,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Initial release after extracting from Calypso.
 
-[3.4.9-alpha]: https://github.com/Automattic/social-previews/compare/v3.4.8...v3.4.9-alpha
+[3.4.9]: https://github.com/Automattic/social-previews/compare/v3.4.8...v3.4.9
 [3.4.8]: https://github.com/Automattic/social-previews/compare/v3.4.7...v3.4.8
 [3.4.7]: https://github.com/Automattic/social-previews/compare/v3.4.6...v3.4.7
 [3.4.6]: https://github.com/Automattic/social-previews/compare/v3.4.5...v3.4.6
